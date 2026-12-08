@@ -1,1 +1,7 @@
 .idea/
+.venv/
+__pycache__/
+*.pyc
+*.db
+data/
+.DS_Store
