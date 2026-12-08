@@ -1,2 +1,7 @@
 .idea/
-/todo_app/data/todo.db
+.venv/
+__pycache__/
+*.pyc
+*.db
+data/
+.DS_Store
