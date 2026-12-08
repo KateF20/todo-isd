@@ -1,20 +1,20 @@
 from pydantic import BaseModel
 
 
-class ItemCreate(BaseModel):
+class TaskCreate(BaseModel):
     title: str
     description: str | None = None
     completed: bool = False
 
 
-class ItemUpdate(BaseModel):
+class TaskUpdate(BaseModel):
     title: str | None = None
     description: str | None = None
     completed: bool | None = None
 
 
-# no delete cuz it doesn't carry any data and therefore doesn't need schema
-
-
-class Item(ItemCreate):
+class Task(TaskCreate):
     id: int
+
+
+# DELETE has no request/response body (only task_id in the path), so it needs no schema
